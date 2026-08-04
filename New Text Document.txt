@@ -1,0 +1,23 @@
+Installation Requirements
+pip install flask opencv-python pyzbar pillow requests pyttsx3
+pip install flask flask-cors opencv-python pyzbar pillow requests qrcode pyttsx3 numpy
+
+
+
+app.py
+
+pip install flask opencv-python pillow qrcode numpy
+
+
+
+app1.py
+
+pip install pandas reportlab matplotlib
+
+
+
+Login credentials:
+
+Admin: admin / admin123
+
+Pharmacist: pharmacist1 / pharma123

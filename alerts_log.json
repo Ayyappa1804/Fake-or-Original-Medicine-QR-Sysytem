@@ -1,0 +1,779 @@
+{
+  "alerts": [
+    {
+      "id": 1,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T18:42:56.415926",
+      "location": "",
+      "status": "fake_detected"
+    },
+    {
+      "id": 2,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T20:07:24.003462",
+      "location": "",
+      "status": "fake_detected"
+    },
+    {
+      "id": 3,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T20:41:32.803687",
+      "location": "",
+      "status": "fake_detected"
+    },
+    {
+      "id": 4,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T20:45:19.245437",
+      "location": "10.802124,79.141479",
+      "status": "fake_detected"
+    },
+    {
+      "id": 5,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T21:54:27.524702",
+      "location": "10.80211327639485,79.1412525669528",
+      "status": "fake_detected"
+    },
+    {
+      "id": 6,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T21:56:00.210240",
+      "location": "",
+      "status": "fake_detected"
+    },
+    {
+      "id": 7,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:03:17.479124",
+      "location": "10.8021279453517,79.14147268743727",
+      "status": "fake_detected"
+    },
+    {
+      "id": 8,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:03:58.855708",
+      "location": "",
+      "status": "fake_detected"
+    },
+    {
+      "id": 9,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:06:16.560442",
+      "location": "10.802124,79.141479",
+      "status": "fake_detected"
+    },
+    {
+      "id": 10,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:14:18.561440",
+      "location": "",
+      "status": "fake_detected"
+    },
+    {
+      "id": 11,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:15:37.214530",
+      "location": "",
+      "status": "fake_detected"
+    },
+    {
+      "id": 12,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:20:36.420863",
+      "location": "",
+      "status": "fake_detected"
+    },
+    {
+      "id": 13,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:22:10.703973",
+      "location": "",
+      "status": "fake_detected"
+    },
+    {
+      "id": 14,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:22:18.635379",
+      "location": "",
+      "status": "fake_detected"
+    },
+    {
+      "id": 15,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:29:32.715463",
+      "location": "10.802124,79.141479",
+      "status": "fake_detected"
+    },
+    {
+      "id": 16,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:40:39.939314",
+      "location": "10.802116254605806,79.14126082080126",
+      "status": "fake_detected"
+    },
+    {
+      "id": 17,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:47:04.988616",
+      "location": "10.801947679184549,79.14151859484979",
+      "status": "fake_detected"
+    },
+    {
+      "id": 18,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:55:40.230544",
+      "location": "10.802124,79.141479",
+      "status": "fake_detected"
+    },
+    {
+      "id": 19,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T22:57:47.751718",
+      "location": "10.802124,79.141479",
+      "status": "fake_detected"
+    },
+    {
+      "id": 20,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T23:12:32.081665",
+      "location": "10.80211327639485,79.1412525669528",
+      "status": "fake_detected"
+    },
+    {
+      "id": 21,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T23:21:13.313850",
+      "location": "10.802124,79.141479",
+      "status": "fake_detected"
+    },
+    {
+      "id": 22,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T23:53:38.389328",
+      "location": "10.801987167706422,79.14148711119266",
+      "status": "fake_detected"
+    },
+    {
+      "id": 23,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-22T23:56:58.687176",
+      "location": "10.801987167706422,79.14148711119266",
+      "status": "fake_detected"
+    },
+    {
+      "id": 24,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-23T00:03:32.420508",
+      "location": "10.802116254605806,79.14126082080126",
+      "status": "fake_detected"
+    },
+    {
+      "id": 25,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "timestamp": "2026-04-23T00:08:56.334841",
+      "location": "10.802116254605806,79.14126082080126",
+      "status": "fake_detected"
+    },
+    {
+      "id": 26,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-23T00:11:57.408058",
+      "location": "10.802116254605806,79.14126082080126",
+      "status": "fake_detected"
+    },
+    {
+      "id": 27,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-23T00:29:56.373371",
+      "location": "10.801987167706422,79.14148711119266",
+      "status": "fake_detected"
+    },
+    {
+      "id": 28,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-23T00:30:21.972640",
+      "location": "10.801987167706422,79.14148711119266",
+      "status": "fake_detected"
+    },
+    {
+      "id": 29,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "274",
+      "timestamp": "2026-04-23T00:43:25.268912",
+      "location": "10.801987167706422,79.14148711119266",
+      "status": "fake_detected"
+    },
+    {
+      "id": 30,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-23T00:46:24.074847",
+      "location": "10.801987167706422,79.14148711119266",
+      "status": "fake_detected"
+    },
+    {
+      "id": 31,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "274",
+      "timestamp": "2026-04-23T01:08:27.310822",
+      "location": "",
+      "status": "fake_detected"
+    },
+    {
+      "id": 32,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-23T01:17:29.271352",
+      "location": "10.802124,79.141479",
+      "status": "fake_detected"
+    },
+    {
+      "id": 33,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-23T09:13:51.686087",
+      "location": "11.6486,78.1833",
+      "status": "fake_detected"
+    },
+    {
+      "id": 34,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-23T12:13:39.761235",
+      "location": "11.6486,78.1833",
+      "status": "fake_detected"
+    },
+    {
+      "id": 35,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "timestamp": "2026-04-23T14:49:37.583215",
+      "location": "11.5848,77.8343",
+      "status": "fake_detected"
+    },
+    {
+      "id": 36,
+      "medicine_name": "Glucont",
+      "batch_no": "ORG1000",
+      "timestamp": "2026-04-24T11:09:11.982350",
+      "location": "11.6809,78.1777",
+      "status": "fake_detected"
+    },
+    {
+      "id": 37,
+      "medicine_name": "Amoxicillinn-X",
+      "batch_no": "ORG1002",
+      "timestamp": "2026-05-09T13:55:40.178905",
+      "location": "10.801707001651401,79.14152358324576",
+      "status": "fake_detected"
+    },
+    {
+      "id": 38,
+      "medicine_name": "Dolo -X",
+      "batch_no": "ORG1009",
+      "timestamp": "2026-05-09T14:11:54.345546",
+      "location": "10.80171629364826,79.14153240408554",
+      "status": "fake_detected"
+    },
+    {
+      "id": 39,
+      "medicine_name": "Glucont",
+      "batch_no": "ORG1000",
+      "timestamp": "2026-05-24T15:43:53.884546",
+      "location": "11.625,78.1474",
+      "status": "fake_detected"
+    },
+    {
+      "id": 40,
+      "medicine_name": "Amoxicillinn-X",
+      "batch_no": "ORG1002",
+      "timestamp": "2026-05-24T15:52:10.887581",
+      "location": "11.625,78.1474",
+      "status": "fake_detected"
+    },
+    {
+      "id": 41,
+      "medicine_name": "Omepragolee",
+      "batch_no": "ORG1008",
+      "timestamp": "2026-05-26T13:48:26.392510",
+      "location": "10.7306955997555,79.06957913105133",
+      "status": "fake_detected"
+    },
+    {
+      "id": 42,
+      "medicine_name": "Cetirizinee-XX",
+      "batch_no": "ORG1004",
+      "timestamp": "2026-05-26T13:49:37.550331",
+      "location": "10.7306955997555,79.06957913105133",
+      "status": "fake_detected"
+    },
+    {
+      "id": 43,
+      "medicine_name": "Omepragolee",
+      "batch_no": "ORG1008",
+      "timestamp": "2026-05-29T12:32:00.392307",
+      "location": "10.730312248941939,79.0693395857949",
+      "status": "fake_detected"
+    },
+    {
+      "id": 44,
+      "medicine_name": "colpol",
+      "batch_no": "890",
+      "timestamp": "2026-05-29T12:42:44.974582",
+      "location": "10.730222005861867,79.0692892627781",
+      "status": "fake_detected"
+    },
+    {
+      "id": 45,
+      "medicine_name": "Glucont",
+      "batch_no": "ORG1000",
+      "timestamp": "2026-05-29T15:56:11.725397",
+      "location": "10.730492138630805,79.06933005232273",
+      "status": "fake_detected"
+    }
+  ],
+  "scans": [
+    {
+      "id": 1,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T18:42:56.411611"
+    },
+    {
+      "id": 2,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T20:07:23.999195"
+    },
+    {
+      "id": 3,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "original",
+      "timestamp": "2026-04-22T20:08:33.615617"
+    },
+    {
+      "id": 4,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T20:41:32.796686"
+    },
+    {
+      "id": 5,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T20:45:19.242257"
+    },
+    {
+      "id": 6,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T21:54:27.519571"
+    },
+    {
+      "id": 7,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T21:56:00.204311"
+    },
+    {
+      "id": 8,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:03:17.474114"
+    },
+    {
+      "id": 9,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:03:58.852441"
+    },
+    {
+      "id": 10,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "original",
+      "timestamp": "2026-04-22T22:05:04.498849"
+    },
+    {
+      "id": 11,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "original",
+      "timestamp": "2026-04-22T22:05:42.867012"
+    },
+    {
+      "id": 12,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:06:16.556879"
+    },
+    {
+      "id": 13,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:14:18.556346"
+    },
+    {
+      "id": 14,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "original",
+      "timestamp": "2026-04-22T22:14:39.783400"
+    },
+    {
+      "id": 15,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "original",
+      "timestamp": "2026-04-22T22:15:24.955534"
+    },
+    {
+      "id": 16,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:15:37.209063"
+    },
+    {
+      "id": 17,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:20:36.416865"
+    },
+    {
+      "id": 18,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:22:10.697556"
+    },
+    {
+      "id": 19,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:22:18.631046"
+    },
+    {
+      "id": 20,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:29:32.710415"
+    },
+    {
+      "id": 21,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "original",
+      "timestamp": "2026-04-22T22:30:09.263010"
+    },
+    {
+      "id": 22,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:40:39.932743"
+    },
+    {
+      "id": 23,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:47:04.982875"
+    },
+    {
+      "id": 24,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:55:40.223410"
+    },
+    {
+      "id": 25,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T22:57:47.744212"
+    },
+    {
+      "id": 26,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T23:12:32.073063"
+    },
+    {
+      "id": 27,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T23:21:13.306174"
+    },
+    {
+      "id": 28,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T23:53:38.383212"
+    },
+    {
+      "id": 29,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-22T23:56:58.680875"
+    },
+    {
+      "id": 30,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-23T00:03:32.414116"
+    },
+    {
+      "id": 31,
+      "medicine_name": "imollll",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-23T00:08:56.326367"
+    },
+    {
+      "id": 32,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-23T00:11:57.401069"
+    },
+    {
+      "id": 33,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-23T00:29:56.363837"
+    },
+    {
+      "id": 34,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-23T00:30:21.966254"
+    },
+    {
+      "id": 35,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "274",
+      "result": "fake",
+      "timestamp": "2026-04-23T00:43:25.260766"
+    },
+    {
+      "id": 36,
+      "medicine_name": "paracitamal",
+      "batch_no": "275",
+      "result": "original",
+      "timestamp": "2026-04-23T00:46:03.978332"
+    },
+    {
+      "id": 37,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-23T00:46:24.068671"
+    },
+    {
+      "id": 38,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "274",
+      "result": "fake",
+      "timestamp": "2026-04-23T01:08:27.301230"
+    },
+    {
+      "id": 39,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-23T01:17:29.262791"
+    },
+    {
+      "id": 40,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-23T09:13:51.677792"
+    },
+    {
+      "id": 41,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "fake",
+      "timestamp": "2026-04-23T12:13:39.744376"
+    },
+    {
+      "id": 42,
+      "medicine_name": "PARACITAMAL",
+      "batch_no": "786",
+      "result": "unknown",
+      "timestamp": "2026-04-23T14:49:37.574192"
+    },
+    {
+      "id": 43,
+      "medicine_name": "Amoxicillin",
+      "batch_no": "ORG1000",
+      "result": "original",
+      "timestamp": "2026-04-23T14:54:52.554527"
+    },
+    {
+      "id": 44,
+      "medicine_name": "Amoxicillin",
+      "batch_no": "ORG1000",
+      "result": "unknown",
+      "timestamp": "2026-04-23T14:59:39.019384"
+    },
+    {
+      "id": 45,
+      "medicine_name": "Paracetamol",
+      "batch_no": "ORG1001",
+      "result": "original",
+      "timestamp": "2026-04-24T10:49:18.981927"
+    },
+    {
+      "id": 46,
+      "medicine_name": "Amoxicillin",
+      "batch_no": "ORG1002",
+      "result": "original",
+      "timestamp": "2026-04-24T10:49:26.143160"
+    },
+    {
+      "id": 47,
+      "medicine_name": "Glucont",
+      "batch_no": "ORG1000",
+      "result": "fake",
+      "timestamp": "2026-04-24T11:09:11.956660"
+    },
+    {
+      "id": 48,
+      "medicine_name": "Amoxicillinn-X",
+      "batch_no": "ORG1002",
+      "result": "fake",
+      "timestamp": "2026-05-09T13:55:40.164139"
+    },
+    {
+      "id": 49,
+      "medicine_name": "Dolo -X",
+      "batch_no": "ORG1009",
+      "result": "fake",
+      "timestamp": "2026-05-09T14:11:54.332234"
+    },
+    {
+      "id": 50,
+      "medicine_name": "Glucont",
+      "batch_no": "ORG1000",
+      "result": "fake",
+      "timestamp": "2026-05-24T15:43:53.875909"
+    },
+    {
+      "id": 51,
+      "medicine_name": "Amoxicillinn-X",
+      "batch_no": "ORG1002",
+      "result": "fake",
+      "timestamp": "2026-05-24T15:52:10.881053"
+    },
+    {
+      "id": 52,
+      "medicine_name": "Paracetamol",
+      "batch_no": "ORG1001",
+      "result": "original",
+      "timestamp": "2026-05-24T15:52:55.980922"
+    },
+    {
+      "id": 53,
+      "medicine_name": "Paracetamol",
+      "batch_no": "ORG1001",
+      "result": "original",
+      "timestamp": "2026-05-26T13:47:33.203102"
+    },
+    {
+      "id": 54,
+      "medicine_name": "Omepragolee",
+      "batch_no": "ORG1008",
+      "result": "fake",
+      "timestamp": "2026-05-26T13:48:26.385047"
+    },
+    {
+      "id": 55,
+      "medicine_name": "Cetirizinee-XX",
+      "batch_no": "ORG1004",
+      "result": "fake",
+      "timestamp": "2026-05-26T13:49:37.542966"
+    },
+    {
+      "id": 56,
+      "medicine_name": "paracitamal",
+      "batch_no": "789",
+      "result": "original",
+      "timestamp": "2026-05-29T12:30:51.780491"
+    },
+    {
+      "id": 57,
+      "medicine_name": "Omepragolee",
+      "batch_no": "ORG1008",
+      "result": "fake",
+      "timestamp": "2026-05-29T12:32:00.383480"
+    },
+    {
+      "id": 58,
+      "medicine_name": "colpol",
+      "batch_no": "890",
+      "result": "fake",
+      "timestamp": "2026-05-29T12:42:44.959870"
+    },
+    {
+      "id": 59,
+      "medicine_name": "Glucont",
+      "batch_no": "ORG1000",
+      "result": "fake",
+      "timestamp": "2026-05-29T15:56:11.714053"
+    }
+  ]
+}

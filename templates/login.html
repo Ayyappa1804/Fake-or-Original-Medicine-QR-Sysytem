@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="{{ url_for('static', filename='images/msqr.ico') }}">
+<title>MediScan Login</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+}
+
+/* LEFT SIDE */
+.left {
+    width: 50%;
+    background: #0aa5a5;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.left h1 {
+    font-size: 60px;
+    letter-spacing: 5px;
+}
+
+.left p {
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+/* RIGHT SIDE */
+.right {
+    width: 50%;
+    background: #f5f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* LOGIN BOX */
+.login-box {
+    width: 350px;
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* BUTTONS */
+button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: #0aa5a5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #088888;
+    transform: scale(1.05);
+}
+
+/* ICON */
+.icon {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100%;
+        height: 50%;
+    }
+
+    .left h1 {
+        font-size: 40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- LEFT SIDE -->
+<div class="left">
+    <h1>MEDISCAN</h1>
+    <p>Fake Medicine Detection System</p>
+</div>
+
+<!-- RIGHT SIDE -->
+<div class="right">
+    <div class="login-box">
+        <div class="icon">💊</div>
+        <h2>Select Login Type</h2>
+
+        <a href="/admin_login">
+            <button>🔐 Admin Login</button>
+        </a>
+
+        <a href="/public_login">
+            <button>👤 Public Login</button>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>

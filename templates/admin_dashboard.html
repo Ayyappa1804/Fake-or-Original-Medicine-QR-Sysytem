@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+body {
+    font-family: 'Segoe UI';
+    background: #0f2027;
+    color:white;
+    text-align:center;
+}
+
+/* CARD */
+.card {
+    background:white;
+    color:black;
+    padding:20px;
+    margin:15px;
+    border-radius:10px;
+    display:inline-block;
+    width:200px;
+}
+
+/* CHART */
+canvas {
+    margin-top:30px;
+}
+
+/* TABLE */
+table {
+    width:80%;
+    margin:20px auto;
+    border-collapse:collapse;
+}
+
+td, th {
+    padding:10px;
+    border-bottom:1px solid #ccc;
+    color:white;
+}
+
+/* 🔥 Top Right Button Container */
+.top-actions {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+/* 🔥 Button Style */
+.back-btn {
+    background: linear-gradient(135deg, #2196f3, #0d47a1);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+/* ✨ Hover Effect */
+.back-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    background: linear-gradient(135deg, #42a5f5, #1565c0);
+}
+
+/* 🔥 Click Effect */
+.back-btn:active {
+    transform: scale(0.95);
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔥 BACK TO MAIN BUTTON -->
+<div class="top-actions">
+    <button onclick="goToMain()" class="back-btn">
+        ⬅ Back to Main
+    </button>
+</div>
+
+<h2>📊 Admin Dashboard</h2>
+
+<div>
+    <div class="card">Total: <span id="total"></span></div>
+    <div class="card">Fake: <span id="fake"></span></div>
+    <div class="card">Original: <span id="original"></span></div>
+</div>
+
+<!-- CHART -->
+<canvas id="chart" width="300" height="300"></canvas>
+
+
+
+
+
+<script>
+
+fetch('/get_dashboard_data')
+.then(res => res.json())
+.then(data => {
+
+    document.getElementById("total").innerText = data.total;
+    document.getElementById("fake").innerText = data.fake;
+    document.getElementById("original").innerText = data.original;
+
+    // 📊 CHART
+    new Chart(document.getElementById("chart"), {
+        type: 'doughnut',
+        data: {
+            labels: ['Fake', 'Original'],
+            datasets: [{
+                data: [data.fake, data.original]
+            }]
+        }
+    });
+
+    // 📋 TABLE
+    let table = document.getElementById("recentTable");
+
+    data.recent.forEach(item => {
+        let row = `
+        <tr>
+            <td>${item.name}</td>
+            <td>${item.is_fake ? "Fake ❌" : "Original ✅"}</td>
+        </tr>
+        `;
+        table.innerHTML += row;
+    });
+
+});
+</script>
+
+<script>
+function goToMain() {
+    window.location.href = "/original_page";
+}
+</script>
+
+</body>
+</html>
